@@ -1,0 +1,10 @@
+[
+  {
+    "file": "DeadArgumentElimination.cpp",
+    "path": "llvm/lib/Transforms/IPO/DeadArgumentElimination.cpp",
+    "target": "DeadArgumentEliminationPass",
+    "tag": "llvmorg-18.1.3",
+    "url": "https://raw.githubusercontent.com/llvm/llvm-project/llvmorg-18.1.3/llvm/lib/Transforms/IPO/DeadArgumentElimination.cpp",
+    "sha256": "b43dc146038182f7edeff9fe5903f16c17dc3d4b4b7a0c062142f6cf3162be09"
+  }
+]

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compiler-fuzzing-experiments"
+version = "0.1.0"
+description = "Six-method compiler fuzzing experiment and measurement framework"
+readme = "README.md"
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["pipeline*", "generators*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

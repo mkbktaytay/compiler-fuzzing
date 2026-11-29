@@ -1,0 +1,121 @@
+experiment:
+  name: six-native-methods-v7-chat-c23-1000
+  language: c11
+  repetitions: 1
+  attempts_per_run: 1000
+  pilot_attempts: 5
+  generation_timeout: 30
+  compiler_timeout: 10
+  execution_timeout: 5
+  reproducibility_runs: 3
+  seeds:
+  - 1
+  - 100001
+  - 200001
+  supplementary_seconds: 1800
+  max_source_bytes: 262144
+compilers:
+  gcc:
+    path: /usr/bin/gcc-14
+    cxx_path: /usr/bin/g++-14
+    optimization:
+    - O0
+    - O2
+    - O3
+  clang:
+    path: /usr/bin/clang
+    optimization:
+    - O0
+    - O2
+    - O3
+generators:
+  csmith:
+    executable: /tools/install/csmith/bin/csmith
+    runtime: /tools/install/csmith/include
+    commit: 0cdc710315cfee9035e22ef4363ca479270d1934
+    repository: https://github.com/csmith-project/csmith.git
+    args: []
+  yarpgen:
+    executable: /tools/yarpgen/build/yarpgen
+    commit: 30072f7779b68a6efab72bc1f56b4f76a2706e03
+    repository: https://github.com/intel/yarpgen.git
+    args:
+    - --std=c11
+  fuzz4all:
+    mode: native
+    batch_size: 30
+    target: /usr/bin/gcc-14
+    chat_max_output_tokens: 4096
+    c23_preflight: true
+    upstream_config: config/full_run/c_std.yaml
+  whitefox:
+    mode: native
+    batch_size: 10
+    native_dir: /tmp/compiler-fuzz-whitefox-native
+    target_manifest: llvm-exec/example.json
+  featurefuzz:
+    mode: native
+    strategy: coverage_guided_feature
+    batch_size: 50
+    native_dir: /tmp/compiler-fuzz-feature-native
+    features: data/all_pr_specific_features.json
+  legofuzz:
+    mode: full
+    native_dir: /tmp/compiler-fuzz-lego-native
+    corpus_dir: /tmp/compiler-fuzz-lego-corpus
+    corpus_manifest: config/lego-corpus.json
+    offline_attempts: 100
+    io_pairs: 5
+    workers: 1
+    stage_timeout: 14400
+    iterations: 10
+    api_parameters:
+      max_output_tokens: 512
+      temperature: 0.7
+      top_p: 0.7
+      stop:
+      - </s>
+      - '[INST]'
+llm:
+  model_env: LLM_MODEL
+  default_model: DeepSeek-V4.1-Flash
+  protocol: chat_completions
+  prompt: prompts/c_generation.txt
+  max_output_tokens: 2500
+  temperature: 0.2
+  send_temperature: true
+  enable_thinking: false
+  request_timeout: 120
+  transport_retries: 1
+  max_requests: 20000
+  pricing_cny_per_million:
+    input: 2.0
+    cached_input: 0.04
+    output: 8.0
+sandbox:
+  image: compiler-fuzzing:c23-v2
+  cpus: 1
+  memory: 1g
+  pids_limit: 64
+  tmpfs_mb: 256
+  output_limit_bytes: 1048576
+reduction:
+  timeout: 600
+  workers: 1
+measurement:
+  enabled: true
+  image: compiler-fuzzing:metrics-c23-v2
+  cohort: valid
+  compiler_timeout: 30
+  optimizations:
+  - O2
+  - O3
+  memory: 2g
+  tmpfs_mb: 512
+  coverage:
+    enabled: true
+    required: true
+    toolchain_dir: /tmp/compiler-fuzz-llvm18-coverage/install
+    scope: /llvm/lib/
+    compiler_timeout: 60
+    export_timeout: 300

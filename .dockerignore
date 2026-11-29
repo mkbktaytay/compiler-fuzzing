@@ -1,0 +1,7 @@
+*
+!docker/
+!docker/**
+!pipeline/
+!pipeline/**
+!scripts/
+!scripts/interesting.py

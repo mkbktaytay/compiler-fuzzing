@@ -1,0 +1,507 @@
+{
+  "repository": "https://github.com/brenocfg/AnghaBench.git",
+  "commit": "d8034ac8562b8c978376008f4b33df01b8887b19",
+  "selection": "deterministic SHA256(path) order; 50 files each from 8cc/curl; 100<size<16384; local reproduction subset, not a claim of original paper corpus size",
+  "files": [
+    {
+      "path": "8cc/test/extr_function.c_t5a.c",
+      "git_blob": "59eb0d0584171e3a03683f83bc10841bba28a776",
+      "size": 555
+    },
+    {
+      "path": "8cc/extr_cpp.c_handle_base_file_macro.c",
+      "git_blob": "7dbfad9c9c7304be599729d62cc016353c810a21",
+      "size": 738
+    },
+    {
+      "path": "8cc/extr_cpp.c_peek_token.c",
+      "git_blob": "8b283eb564888ea7cccd6534c09ac5698788249d",
+      "size": 612
+    },
+    {
+      "path": "8cc/extr_cpp.c_read_else.c",
+      "git_blob": "b29e3be5ccda5b4d353e40de68e656f2d7cb8f2b",
+      "size": 1265
+    },
+    {
+      "path": "8cc/extr_cpp.c_read_ifndef.c",
+      "git_blob": "bceb2af07a9acd0a16ccc3236c6c1e970cb9c400",
+      "size": 1624
+    },
+    {
+      "path": "8cc/extr_parse.c_read_generic.c",
+      "git_blob": "3d1ec071612856344dc34ccc1f906dfce8e4e1f8",
+      "size": 1735
+    },
+    {
+      "path": "8cc/extr_utiltest.c_assert_int2.c",
+      "git_blob": "3b19c635963b8d68ac67122b604f519f133cc2e7",
+      "size": 150
+    },
+    {
+      "path": "8cc/extr_file.c_close_file.c",
+      "git_blob": "f0d0ce217f4f361e1e719ddc2bcde3cfea760510",
+      "size": 635
+    },
+    {
+      "path": "8cc/test/extr_float.c_tf3.c",
+      "git_blob": "156d91376d51a424d4afa7c6d640dee74f0d5803",
+      "size": 424
+    },
+    {
+      "path": "8cc/test/extr_bitop.c_testmain.c",
+      "git_blob": "f10e0b0ddd8c06edd193632000d0de54379868ed",
+      "size": 742
+    },
+    {
+      "path": "8cc/extr_parse.c_concatenate_string.c",
+      "git_blob": "6d10c0291824356ce13d58ee8142f25704c2c9ef",
+      "size": 1787
+    },
+    {
+      "path": "8cc/extr_main.c_parse_f_arg.c",
+      "git_blob": "0bd501abb12f54f592d7e343c66361a0cabb635a",
+      "size": 802
+    },
+    {
+      "path": "8cc/extr_vector.c_vec_reverse.c",
+      "git_blob": "cd1e80e1519662f1902e6a7aacdcd6c1a2f9cd80",
+      "size": 752
+    },
+    {
+      "path": "8cc/test/extr_funcargs.c_many_floats.c",
+      "git_blob": "80f557d07f0ea559360e68ec719ff3a54354dadf",
+      "size": 1046
+    },
+    {
+      "path": "8cc/extr_cpp.c_unget_all.c",
+      "git_blob": "581d901c7d6bb3acb33305f554e2f9cfb425eabf",
+      "size": 740
+    },
+    {
+      "path": "8cc/extr_cpp.c_handle_line_macro.c",
+      "git_blob": "b040e46042e6b9366e000b68436b99d70e251241",
+      "size": 904
+    },
+    {
+      "path": "8cc/extr_parse.c_read_expr.c",
+      "git_blob": "72e6361a73fed6d24a9c3e8873b8d184471c62f8",
+      "size": 750
+    },
+    {
+      "path": "8cc/extr_debug.c_ty2s.c",
+      "git_blob": "0d0ecf0c2615f1d82b4c2b41d8421c2b3f0d1993",
+      "size": 586
+    },
+    {
+      "path": "8cc/extr_parse.c_read_typeof.c",
+      "git_blob": "5f91cedebcd1d5b10fa6659e8e2a003023bafb48",
+      "size": 892
+    },
+    {
+      "path": "8cc/test/extr_sizeof.c_testmain.c",
+      "git_blob": "b173372ba231f536c3d82cb9ce1c75be7fe48e60",
+      "size": 955
+    },
+    {
+      "path": "8cc/extr_gen.c_emit_comp.c",
+      "git_blob": "5946a8ceb8bffea077cb5c1646805795e565a05c",
+      "size": 1887
+    },
+    {
+      "path": "8cc/extr_parse.c_read_conditional_expr.c",
+      "git_blob": "a3e9a12c6e2d121b3e144671bdb1bb9aed0f5bf4",
+      "size": 774
+    },
+    {
+      "path": "8cc/extr_parse.c_read_relational_expr.c",
+      "git_blob": "8f015ed7dcdd3ecbf25bf52607cc33f74d28ca0d",
+      "size": 1288
+    },
+    {
+      "path": "8cc/test/extr_decl.c_t4.c",
+      "git_blob": "2e7898b957d09a5fd11017bae39bf280c4090123",
+      "size": 540
+    },
+    {
+      "path": "8cc/extr_set.c_set_union.c",
+      "git_blob": "5a62d4f69ae95d7231057a55c825c5328d1e5034",
+      "size": 794
+    },
+    {
+      "path": "8cc/extr_parse.c_update_union_offset.c",
+      "git_blob": "0991f7bbd93a9a543d776fa4dcebca2c503752f9",
+      "size": 1854
+    },
+    {
+      "path": "8cc/extr_gen.c_set_reg_nums.c",
+      "git_blob": "5886b009dc274ec0b9e1151f683f97ad45eea86f",
+      "size": 980
+    },
+    {
+      "path": "8cc/test/extr_control.c_test_if11.c",
+      "git_blob": "04066266ca9aad05b710dfacee99ba9adaea5225",
+      "size": 445
+    },
+    {
+      "path": "8cc/test/extr_arith.c_test_relative.c",
+      "git_blob": "8426fcda1f7d454d508e946ad750d21c56ee3652",
+      "size": 1037
+    },
+    {
+      "path": "8cc/test/extr_pointer.c_subtract.c",
+      "git_blob": "ee9a438b603f33f58e1659d8e7f75693b1e3817d",
+      "size": 578
+    },
+    {
+      "path": "8cc/extr_parse.c_read_cast_expr.c",
+      "git_blob": "cde1f351a44724c4059a857641c533955ced9169",
+      "size": 1570
+    },
+    {
+      "path": "8cc/extr_cpp.c_read_error.c",
+      "git_blob": "94ca3c4fcc2b582f5f6a237acfb9277e303cd4d7",
+      "size": 669
+    },
+    {
+      "path": "8cc/extr_gen.c_restore_arg_regs.c",
+      "git_blob": "a6de55c07985b9763bf8824e579b1fa3fbac3684",
+      "size": 751
+    },
+    {
+      "path": "8cc/extr_cpp.c_read_ident.c",
+      "git_blob": "d0888ad792d69bd13ffa6992c95fc4e96541d78b",
+      "size": 836
+    },
+    {
+      "path": "8cc/extr_gen.c_emit_func_prologue.c",
+      "git_blob": "534a4760c909a31f74a2785e19b79a1d94a39c75",
+      "size": 2089
+    },
+    {
+      "path": "8cc/extr_utiltest.c_test_path.c",
+      "git_blob": "57d6d8287616c14067ea6ef750628dd48e40dfea",
+      "size": 943
+    },
+    {
+      "path": "8cc/extr_cpp.c_copy_token.c",
+      "git_blob": "a1254c7a872a4496a3a70487c1aa1e1c8cefdc7e",
+      "size": 595
+    },
+    {
+      "path": "8cc/extr_parse.c_read_subscript_expr.c",
+      "git_blob": "61cb41d5c0f892ccadd2828797a46f572c1155b3",
+      "size": 1284
+    },
+    {
+      "path": "8cc/test/extr_generic.c_testmain.c",
+      "git_blob": "46ab4169b44cd86c055dbab9fa2d76a1523c35d8",
+      "size": 471
+    },
+    {
+      "path": "8cc/extr_cpp.c_try_include.c",
+      "git_blob": "c6a5d63bb893eb2f896dae60c2606e93cbc8a826",
+      "size": 1287
+    },
+    {
+      "path": "8cc/extr_gen.c_emit_global_var.c",
+      "git_blob": "c70ec34a5137c66e896907d0a5cd0c2a7c46f882",
+      "size": 807
+    },
+    {
+      "path": "8cc/extr_parse.c_peek.c",
+      "git_blob": "d84d9eb7f77638e709857a2fc0a1da6b1d90efa6",
+      "size": 538
+    },
+    {
+      "path": "8cc/extr_parse.c_read_toplevels.c",
+      "git_blob": "6018bf7a813a2417cb02eb9f73ba689b9f73f6d9",
+      "size": 1100
+    },
+    {
+      "path": "8cc/test/extr_struct.c_t9.c",
+      "git_blob": "6b0b9eab29fcc3cfbfcc51718e33bc89defca219",
+      "size": 623
+    },
+    {
+      "path": "8cc/extr_gen.c_emit_intcast.c",
+      "git_blob": "46251cb9cd8e094a094f8e4a80a2d571601246a1",
+      "size": 1169
+    },
+    {
+      "path": "8cc/extr_parse.c_wrap.c",
+      "git_blob": "00fe6de8011730762c4c618cacb0930e8f39803c",
+      "size": 879
+    },
+    {
+      "path": "8cc/test/extr_array.c_t6a.c",
+      "git_blob": "23fa89b4bdffe4bf2d201c1a7e1284e3a64a30fc",
+      "size": 524
+    },
+    {
+      "path": "8cc/extr_cpp.c_read_define.c",
+      "git_blob": "d52a1c9b268712ba8756a44232305e2c7f4f3db1",
+      "size": 1051
+    },
+    {
+      "path": "8cc/test/extr_pointer.c_t6.c",
+      "git_blob": "b962f41f38a0eb08035ed05ff1eed77bc4c6be85",
+      "size": 826
+    },
+    {
+      "path": "8cc/extr_lex.c_peek.c",
+      "git_blob": "506d3fb35bdfdb41012989beb6c5f98d08e01883",
+      "size": 540
+    },
+    {
+      "path": "curl/src/extr_tool_formparse.c_tool_mime_stdin_seek.c",
+      "git_blob": "5a3690d5465b07ce5abb4c49ad29b3a480f1de71",
+      "size": 1311
+    },
+    {
+      "path": "curl/lib/extr_urlapi.c_curl_url_get.c",
+      "git_blob": "e1bfb81e6152bf099d4276bb9e2d55dc105298a4",
+      "size": 7941
+    },
+    {
+      "path": "curl/tests/libtest/extr_lib1905.c_test.c",
+      "git_blob": "81b65d8b355cea35d687b775fb7dd3bc5eb648d4",
+      "size": 3442
+    },
+    {
+      "path": "curl/docs/examples/extr_externalsocket.c_closecb.c",
+      "git_blob": "ea4ff5d6bb1dbdbdf7603dfcc4873792e469b98d",
+      "size": 634
+    },
+    {
+      "path": "curl/src/extr_tool_paramhlp.c_str2double.c",
+      "git_blob": "b75574cac64689c6746fc9e3b7e78760824dab3a",
+      "size": 1169
+    },
+    {
+      "path": "curl/tests/unit/extr_unit1394.c_unit_stop.c",
+      "git_blob": "e5e4cfa288f960b381a7dcb4beefe7a2f2b2da97",
+      "size": 445
+    },
+    {
+      "path": "curl/tests/server/extr_tftpd.c_nak.c",
+      "git_blob": "0a69c5e703b1b1924e2b4f96136e7d79a8fcc20b",
+      "size": 1782
+    },
+    {
+      "path": "curl/tests/unit/extr_unit1305.c_unit_stop.c",
+      "git_blob": "46c0e0d002633930f4ef1eed2eb4cbd95c0fe4b7",
+      "size": 1093
+    },
+    {
+      "path": "curl/lib/extr_url.c_detect_proxy.c",
+      "git_blob": "59e9cb81cfecf0e9d021ac274eaec6c45e11708a",
+      "size": 3043
+    },
+    {
+      "path": "curl/lib/extr_hash.c_Curl_hash_delete.c",
+      "git_blob": "859570dc00c90cb28438d59a7bc6344d6a27569b",
+      "size": 1398
+    },
+    {
+      "path": "curl/lib/extr_select.c_Curl_socket_check.c",
+      "git_blob": "95f1236af2424a58c1da3a4ae2955cef546f9a14",
+      "size": 7689
+    },
+    {
+      "path": "curl/lib/extr_pop3.c_pop3_statemach_act.c",
+      "git_blob": "76028a263ce4347f6cfb828cfac566614c5c1fb2",
+      "size": 3799
+    },
+    {
+      "path": "curl/tests/libtest/extr_lib575.c_test.c",
+      "git_blob": "308b5b9bc7e7576e1ffd4b6020edc7186e3356d9",
+      "size": 3330
+    },
+    {
+      "path": "curl/lib/extr_pop3.c_pop3_perform_capa.c",
+      "git_blob": "1939853be53c3aabf2abbb37e31c924a614c9b15",
+      "size": 1547
+    },
+    {
+      "path": "curl/lib/vauth/extr_digest.c_auth_digest_md5_to_ascii.c",
+      "git_blob": "091e5b1bc6798365ebd9e28620c85dd2f3c474e6",
+      "size": 725
+    },
+    {
+      "path": "curl/lib/extr_socks.c_Curl_SOCKS4.c",
+      "git_blob": "29061a5965154be440504757271329a0f4fcb541",
+      "size": 10928
+    },
+    {
+      "path": "curl/lib/extr_imap.c_imap_state_servergreet_resp.c",
+      "git_blob": "d7d1351bbd13f28e7d039c28fa431aefe26b82ae",
+      "size": 1687
+    },
+    {
+      "path": "curl/tests/server/extr_socksd.c_socks4.c",
+      "git_blob": "e846907327e27497c6525694d72d72e5f335995f",
+      "size": 2283
+    },
+    {
+      "path": "curl/docs/examples/extr_sftpuploadresume.c_readfunc.c",
+      "git_blob": "7d28ddc78154a2ae5a7b3f8d9073df8eacd32522",
+      "size": 807
+    },
+    {
+      "path": "curl/lib/extr_progress.c_progress_calc.c",
+      "git_blob": "1259fc9bddd2681c1196c7f3f0f72f3a26a790dd",
+      "size": 4934
+    },
+    {
+      "path": "curl/lib/vauth/extr_digest.c_Curl_auth_decode_digest_http_message.c",
+      "git_blob": "c2de3579266eaaacfd4c9509ac9b5634c5dc6a68",
+      "size": 5937
+    },
+    {
+      "path": "curl/lib/extr_pop3.c_pop3_state_pass_resp.c",
+      "git_blob": "24dff829f6a76d1e474e4269836aaea65e3423a7",
+      "size": 1260
+    },
+    {
+      "path": "curl/tests/server/extr_fake_ntlm.c_main.c",
+      "git_blob": "e5fdf375efdbec46ee8f45d7224abca75e742063",
+      "size": 6443
+    },
+    {
+      "path": "curl/lib/extr_if2ip.c_Curl_ipv6_scope.c",
+      "git_blob": "5f423667951c5481e260ddc4bf99c7efe3f33454",
+      "size": 1607
+    },
+    {
+      "path": "curl/lib/extr_mime.c_strippath.c",
+      "git_blob": "b200206be6dbaf6dade93f7a3d41494c4dcca91e",
+      "size": 901
+    },
+    {
+      "path": "curl/tests/unit/extr_unit1602.c_unit_stop.c",
+      "git_blob": "9be8029ba275ced248ca5e35679335e818396bf1",
+      "size": 580
+    },
+    {
+      "path": "curl/tests/libtest/extr_lib1517.c_test.c",
+      "git_blob": "e3b63e7a90b4d26a5d303576affbf625dcaae5d6",
+      "size": 2950
+    },
+    {
+      "path": "curl/docs/examples/extr_ghiper.c_setsock.c",
+      "git_blob": "3a8deaa53ce07ae0f6fc8e63c6c1f5482a5e067e",
+      "size": 1382
+    },
+    {
+      "path": "curl/lib/extr_hash.c_Curl_hash_clean_with_criterium.c",
+      "git_blob": "b49dd1576856883a9fafe03e1dfcc84b64e6e812",
+      "size": 1481
+    },
+    {
+      "path": "curl/src/extr_tool_formparse.c_tool_mime_stdin_read.c",
+      "git_blob": "7a27883360eda6da34dae074d6c1209fe5bb9d17",
+      "size": 2017
+    },
+    {
+      "path": "curl/lib/extr_pop3.c_pop3_setup_connection.c",
+      "git_blob": "461189691bb07bf7d94dbaf925d7d6667c8a3e30",
+      "size": 860
+    },
+    {
+      "path": "curl/docs/examples/extr_ftpsget.c_my_fwrite.c",
+      "git_blob": "56882e1e62c57360eddb56a20503ff2b8e60f90f",
+      "size": 970
+    },
+    {
+      "path": "curl/lib/extr_file.c_file_connect.c",
+      "git_blob": "7966b358d6e5feedad7b612250d51913989d71cf",
+      "size": 3691
+    },
+    {
+      "path": "curl/tests/unit/extr_unit1653.c_unit_stop.c",
+      "git_blob": "dd9fde516c0ef65a8c584e516976c9364de27613",
+      "size": 516
+    },
+    {
+      "path": "curl/lib/extr_cookie.c_cookie_sort.c",
+      "git_blob": "dab957970a2601deec6fb04d28a0616f9bea3067",
+      "size": 1400
+    },
+    {
+      "path": "curl/docs/examples/extr_cookie_interface.c_main.c",
+      "git_blob": "8222cb4e63f58de87a83fc06701f998b2f8c517c",
+      "size": 3814
+    },
+    {
+      "path": "curl/lib/extr_formdata.c_AddHttpPost.c",
+      "git_blob": "91d9d41765613584ee8d2770f1634e63d9de6530",
+      "size": 2276
+    },
+    {
+      "path": "curl/lib/extr_urlapi.c_hostname_check.c",
+      "git_blob": "124717f0e2de5582b2f19d4eefb146769fbcaf90",
+      "size": 2796
+    },
+    {
+      "path": "curl/packages/OS400/extr_ccsidcurl.c_curl_easy_strerror_ccsid.c",
+      "git_blob": "716027e4b7cfba83c30172aaa526e1590014a9ec",
+      "size": 1183
+    },
+    {
+      "path": "curl/tests/libtest/extr_lib540.c_test.c",
+      "git_blob": "167ba2abfa47a4c545d89874491d9f9d15675e79",
+      "size": 2716
+    },
+    {
+      "path": "curl/docs/examples/extr_multi-uv.c_curl_close_cb.c",
+      "git_blob": "12eecd80b3fabb1f003e31c2196a39903e4a2b05",
+      "size": 747
+    },
+    {
+      "path": "curl/tests/libtest/extr_lib1592.c_test.c",
+      "git_blob": "c6e3c9a7f38cd50ac0858c1bf8121613d6a0f843",
+      "size": 4610
+    },
+    {
+      "path": "curl/lib/extr_mime.c_curl_mime_init.c",
+      "git_blob": "217611f3182e1846ce9a69607272d476a1a61bf5",
+      "size": 1640
+    },
+    {
+      "path": "curl/docs/examples/extr_http3-present.c_main.c",
+      "git_blob": "42d024f00f476b05dcc422cc713e76fdcef9c355",
+      "size": 1298
+    },
+    {
+      "path": "curl/src/extr_tool_operate.c_add_parallel_transfers.c",
+      "git_blob": "08d51130c9ff3bdb27a3eb044ef915273161a7ec",
+      "size": 2604
+    },
+    {
+      "path": "curl/src/extr_tool_setopt.c_libcurl_generate_slist.c",
+      "git_blob": "445e0000ae77689fd2b80436b47d627607430b20",
+      "size": 1728
+    },
+    {
+      "path": "curl/lib/extr_warnless.c_curlx_sltoui.c",
+      "git_blob": "caeaf2b1e371270b94ed704e31a3fb7047c6c8f9",
+      "size": 882
+    },
+    {
+      "path": "curl/lib/extr_strcase.c_curl_strequal.c",
+      "git_blob": "db2ff7b203394a24322f6f3f48945196ca419ccc",
+      "size": 550
+    },
+    {
+      "path": "curl/lib/extr_if2ip.c_Curl_if2ip.c",
+      "git_blob": "dcf462aee6e0a59536248f1ad63c82966ccb2e4f",
+      "size": 818
+    },
+    {
+      "path": "curl/tests/libtest/extr_lib582.c_curlTimerCallback.c",
+      "git_blob": "337e49b87fdf8d4c09d6e2f297b72208bd62de3f",
+      "size": 823
+    }
+  ]
+}

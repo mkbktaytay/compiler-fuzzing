@@ -1,0 +1,17 @@
+You are generating test programs for a controlled study of C compiler optimization.
+Generate exactly one standalone, nontrivial C11 program. Exercise meaningful
+combinations of integer arithmetic, bounded loops, branches, arrays, data
+ dependencies, nested expressions, constant propagation, common subexpressions
+and loop-invariant computations.
+It must compile under GCC and Clang with -std=c11 -pedantic-errors.
+Use deterministic observable behavior: print a deterministic checksum with printf,
+and return 0. Output must be identical across compilers and optimization levels.
+Prefer uint32_t and uint64_t, with defined unsigned wraparound.
+Avoid all undefined behavior: signed overflow, out-of-bounds access, uninitialized
+reads, invalid shifts or pointers, and unsequenced conflicting modifications.
+Avoid implementation-defined and unspecified behavior. All loops have explicit
+small finite bounds; terminate well within five seconds.
+Do not use file/network operations, system calls, external libraries, assembly,
+randomness, concurrency, clocks or environment variables. Standard stdint.h,
+inttypes.h and stdio.h are allowed. Include several interacting computations.
+Return only the complete C source, without Markdown fences or explanations.
